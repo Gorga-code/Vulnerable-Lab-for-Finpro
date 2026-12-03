@@ -1,0 +1,11 @@
+{
+  "name": "vulnlab",
+  "version": "1.0.0",
+  "description": "Web latihan penetration testing (LFI & Stored XSS) - HANYA untuk lab lokal/edukasi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true,
+  "license": "UNLICENSED"
+}
